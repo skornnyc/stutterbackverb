@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKORN Stutter Backverb Support</title>
+<meta name="description" content="Help and contact for SKORN Stutter Backverb, the vocal stutter and reverse-reverb plug-in for Mac.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="">
+    <div>
+      <h1>SKORN Stutter Backverb</h1>
+      <p>Tempo-synced stutters and reverse reverb for vocals.</p>
+    </div>
+  </div>
+
+  <img class="shot" src="screenshot.jpg" width="1600" height="1000"
+       alt="SKORN Stutter Backverb with its red STUTTER panel, blue BACKVERB panel and CAPTURE &amp; DRAG strip">
+
+  <p>SKORN Stutter Backverb is one effect with two sections. <b>STUTTER</b> repeats the slice of
+  the word that's playing, in time with your song. <b>BACKVERB</b> adds a reverse-reverb swell
+  that rises into each word. <b>CAPTURE &amp; DRAG</b> prints a stutter or swell of a single word as
+  an audio file you drag straight into your session.</p>
+  <p class="muted">Requires macOS 12 Monterey or later, on Apple silicon or Intel.</p>
+
+  <h2>Getting started</h2>
+  <h3>In your DAW (Audio Unit)</h3>
+  <ol>
+    <li>Open the SKORN Stutter Backverb app once after installing it, so macOS registers the
+      plug-in, then quit it.</li>
+    <li>In Logic Pro, GarageBand, MainStage or another app that hosts Audio Unit v3 effects, add
+      <b>SKORN › STUTTER BACKVERB</b> as an effect on a vocal track.</li>
+    <li>Hold the <b>STUTTER</b> pad while the song plays, or turn up <b>AUTO</b> for stutters on
+      their own. Turn on <b>BACKVERB</b> for swells into each word.</li>
+  </ol>
+  <h3>On its own</h3>
+  <ol>
+    <li>Open the app and allow microphone access, so it can process your audio input. Use
+      headphones to avoid feedback, and click <b>Options › Audio/MIDI Settings…</b> to pick your
+      audio interface.</li>
+    <li>Or skip the input: click <b>LOAD FILE</b> (or drop a vocal on the waveform), select a word,
+      and press <b>PREVIEW</b>.</li>
+  </ol>
+
+  <h2>Common questions</h2>
+
+  <h3>My DAW doesn't list the plug-in.</h3>
+  <p>Open the SKORN Stutter Backverb app once, quit it, then restart your DAW. In Logic Pro, use
+  <b>Settings › Plug-in Manager › Reset &amp; Rescan Selection</b>. The App Store version is an Audio
+  Unit v3 effect, so it appears in apps that host Audio Unit v3 effects; it doesn't install VST3
+  or AAX plug-ins.</p>
+
+  <h3>What's the difference between PRE and LIVE?</h3>
+  <p><b>PRE</b> is true reverse reverb: the swell rises into each word and stops exactly on it. The
+  plug-in reports the swell length as latency, and your DAW compensates for it. <b>LIVE</b> has no
+  latency, for recording: the swell rises after each word, into the next beat.</p>
+
+  <h3>Where do the prints go?</h3>
+  <p>CAPTURE &amp; DRAG saves each print as a 24-bit WAV in <b>Music › SKORN Prints</b>, named with
+  its mode, position and tempo, and you drag it from the plug-in into your session. Old prints are
+  never deleted, because your session may still use them; delete them yourself when you no longer
+  need them.</p>
+
+  <h3>Why does the app ask for the microphone?</h3>
+  <p>So the standalone app can process the audio coming into your Mac: a microphone or your
+  audio interface. Nothing is recorded unless you press CAPTURE, and nothing leaves your Mac. If
+  you said no, allow it later in <b>System Settings › Privacy &amp; Security › Microphone</b>.</p>
+
+  <div class="contact">
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:skorn@me.com">skorn@me.com</a>. Please include your macOS version,
+    your DAW and what you were doing when the problem happened.</p>
+  </div>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a>
+  <span>© 2026 Paul Jean</span>
+</footer>
+</body>
+</html>
